@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package >
+  <metadata>
+    <id>RePag.GUI</id>
+    <version>3.25.7</version>
+    <authors>René Pagel</authors>
+    <owners>RePag</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <projectUrl>https://repag.net/</projectUrl>
+    <icon>content\NuGetLogo.png</icon>
+    <description>Application and GUI-Elements</description>
+    <summary>
+      Contains all GUI elements from the standard elements to the table view.
+    </summary>
+    <releaseNotes>https://github.com/RePag-net/RePag-net.github.io/releases/tag/2.4.7</releaseNotes>
+    <copyright>Copyright 2025</copyright>
+    <tags>native RePag GUI</tags>
+    <dependencies>
+      <group targetFramework="native0.0">
+        <dependency version="2.4.7" id="RePag.Core"/>
+        <dependency version="3.15.8" id="RePag.FileVersion"/>
+        <dependency version="2.27.7" id="RePag.System"/>
+      </group>     
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="Release.txt" target="content"/>
+    <file src="..\..\content\NuGetLogo.png" target="content"/>
+    <file src="..\..\Include\ProgDlg.h" target="include"/>
+    <file src="..\..\Include\Document.h" target="include"/>
+    <file src="..\..\Include\Image.h" target="include"/>
+    <file src="..\..\Include\Media.h" target="include"/>
+    <file src="..\..\Include\StdElem.h" target="include"/>
+    <file src="..\..\Include\Table.h" target="include"/>
+    <file src="..\..\Include\Menu.h" target="include"/>
+    <file src="..\..\Include\Fieldsizes.h" target="include"/>
+		<file src="..\..\Release\x86\ProgDlg.dll" target="runtimes\x86\native"/>
+		<file src="..\..\Release\x86\ProgDlg.lib" target="lib\x86\native"/>
+		<file src="..\..\Release\x86\ProgDlg.pdb" target="pdb\x86\native"/>
+		<file src="..\..\Release\x86\Document.dll" target="runtimes\x86\native"/>
+		<file src="..\..\Release\x86\Document.lib" target="lib\x86\native"/>
+		<file src="..\..\Release\x86\Document.pdb" target="pdb\x86\native"/>
+		<file src="..\..\Release\x86\Image.dll" target="runtimes\x86\native"/>
+		<file src="..\..\Release\x86\Image.lib" target="lib\x86\native"/>
+		<file src="..\..\Release\x86\Image.pdb" target="pdb\x86\native"/>
+		<file src="..\..\Release\x86\Media.dll" target="runtimes\x86\native"/>
+		<file src="..\..\Release\x86\Media.lib" target="lib\x86\native"/>
+		<file src="..\..\Release\x86\Media.pdb" target="pdb\x86\native"/>
+		<file src="..\..\Release\x86\StdElem.dll" target="runtimes\x86\native"/>
+		<file src="..\..\Release\x86\StdElem.lib" target="lib\x86\native"/>
+		<file src="..\..\Release\x86\StdElem.pdb" target="pdb\x86\native"/>
+		<file src="..\..\Release\x86\Table.dll" target="runtimes\x86\native"/>
+		<file src="..\..\Release\x86\Table.lib" target="lib\x86\native"/>
+		<file src="..\..\Release\x86\Table.pdb" target="pdb\x86\native"/>
+    <file src="..\..\Release\x64\ProgDlg.dll" target="runtimes\x64\native"/>
+    <file src="..\..\Release\x64\ProgDlg.lib" target="lib\x64\native"/>
+		<file src="..\..\Release\x64\ProgDlg.pdb" target="pdb\x64\native"/>
+    <file src="..\..\Release\x64\Document.dll" target="runtimes\x64\native"/>
+    <file src="..\..\Release\x64\Document.lib" target="lib\x64\native"/>
+		<file src="..\..\Release\x64\Document.pdb" target="pdb\x64\native"/>
+    <file src="..\..\Release\x64\Image.dll" target="runtimes\x64\native"/>
+    <file src="..\..\Release\x64\Image.lib" target="lib\x64\native"/>
+		<file src="..\..\Release\x64\Image.pdb" target="pdb\x64\native"/>
+    <file src="..\..\Release\x64\Media.dll" target="runtimes\x64\native"/>
+    <file src="..\..\Release\x64\Media.lib" target="lib\x64\native"/>
+		<file src="..\..\Release\x64\Media.pdb" target="pdb\x64\native"/>
+    <file src="..\..\Release\x64\StdElem.dll" target="runtimes\x64\native"/>
+    <file src="..\..\Release\x64\StdElem.lib" target="lib\x64\native"/>
+		<file src="..\..\Release\x64\StdElem.pdb" target="pdb\x64\native"/>
+    <file src="..\..\Release\x64\Table.dll" target="runtimes\x64\native"/>
+    <file src="..\..\Release\x64\Table.lib" target="lib\x64\native"/>
+		<file src="..\..\Release\x64\Table.pdb" target="pdb\x64\native"/>
+  </files>
+</package>
